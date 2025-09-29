@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: #fff;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background: #0d1b2a;
+  padding: 15px;
+  font-size: 26px;
+  font-weight: bold;
+  color: #00d4ff;
+  text-shadow: 2px 2px 5px black;
+}
+h2 {
+  margin-top: 20px;
+  color: #ffe600;
+  text-shadow: 1px 1px 4px black;
+}
+.personajes, .escenarios {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px auto;
+  flex-wrap: wrap;
+}
+.personaje, .escenario {
+  border: 3px solid #fff;
+  border-radius: 15px;
+  padding: 10px;
+  width: 170px;
+  height: auto;
+  background: rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.personaje img, .escenario img {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.personaje:hover, .escenario:hover {
+  border-color: #00e756;
+  transform: scale(1.05);
+  box-shadow: 0 0 12px #00ffcc;
+}
+.seleccionado {
+  border-color: gold !important;
+  box-shadow: 0 0 15px gold;
+}
+.descripcion {
+  font-size: 14px;
+  color: #f0f0f0;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 5px;
+  border-radius: 8px;
+}
+#resultado {
+  margin-top: 30px;
+  font-size: 22px;
+  font-weight: bold;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  border-radius: 10px;
+  display: inline-block;
+}
